@@ -1,0 +1,424 @@
+{
+ "roles": {
+  "ux-researcher": {
+   "Scénář 6 (měsíc)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čísla sedí na § 11": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    4.0,
+    4.0,
+    5.0
+   ],
+   "Jeden člověk (F14)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Celkem za tvou roli": [
+    4.8,
+    3.7,
+    4.1
+   ]
+  },
+  "methodologist": {
+   "Scénář 6 (měsíc)": [
+    5.0,
+    5.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    4.0,
+    3.0,
+    4.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čísla sedí na § 11": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    5.0,
+    4.0,
+    5.0
+   ],
+   "Jeden člověk (F14)": [
+    5.0,
+    3.0,
+    3.0
+   ],
+   "Celkem za tvou roli": [
+    4.8,
+    3.8,
+    4.0
+   ]
+  },
+  "partner": {
+   "Scénář 6 (měsíc)": [
+    4.0,
+    3.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    4.0,
+    3.0,
+    3.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    4.0,
+    3.0,
+    3.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čísla sedí na § 11": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    3.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    4.0,
+    4.0,
+    5.0
+   ],
+   "Jeden člověk (F14)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Celkem za tvou roli": [
+    4.5,
+    3.5,
+    4.0
+   ]
+  },
+  "product-manager": {
+   "Scénář 6 (měsíc)": [
+    4.0,
+    5.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    5.0,
+    3.0,
+    3.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    5.0,
+    4.0,
+    3.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    3.0
+   ],
+   "Čísla sedí na § 11": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    5.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Jeden člověk (F14)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Celkem za tvou roli": [
+    5.0,
+    4.0,
+    3.0
+   ]
+  },
+  "tech-lead": {
+   "Scénář 6 (měsíc)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    4.0,
+    4.0,
+    3.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čísla sedí na § 11": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Jeden člověk (F14)": [
+    5.0,
+    2.0,
+    3.0
+   ],
+   "Celkem za tvou roli": [
+    4.8,
+    3.6,
+    3.8
+   ]
+  },
+  "household-finance-advisor": {
+   "Scénář 6 (měsíc)": [
+    4.0,
+    5.0,
+    4.0
+   ],
+   "Scénář 2 (rok, kdo co nese)": [
+    5.0,
+    5.0,
+    4.0
+   ],
+   "Scénář 1 (úklid po roce)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Scénář 4 (Anna třídí svoje)": [
+    5.0,
+    3.0,
+    4.0
+   ],
+   "Díry z § 8 zavřené": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "Čísla sedí na § 11": [
+    4.0,
+    3.0,
+    5.0
+   ],
+   "Čitelnost pro Annu bez výkladu": [
+    4.0,
+    5.0,
+    4.0
+   ],
+   "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+    4.0,
+    4.0,
+    5.0
+   ],
+   "Jeden člověk (F14)": [
+    4.0,
+    3.0,
+    5.0
+   ],
+   "Celkem za tvou roli": [
+    5.0,
+    4.0,
+    4.0
+   ]
+  },
+  "visual-designer": {
+   "Vizuální hierarchie (co je hlavní)": [
+    5,
+    4,
+    3
+   ],
+   "Typografie a čísla": [
+    4,
+    4,
+    3
+   ],
+   "Mezery, mřížka, seskupení": [
+    4,
+    4,
+    4
+   ],
+   "Barva s významem, kontrast": [
+    4,
+    3,
+    3
+   ],
+   "Grafy a vizualizace dat": [
+    5,
+    3,
+    4
+   ],
+   "Konzistence napříč obrazovkami": [
+    5,
+    3,
+    3
+   ],
+   "Držení výchozí sady (tokeny, komponenty)": [
+    4,
+    4,
+    4
+   ],
+   "Hustota a klid obrazovky": [
+    3,
+    5,
+    4
+   ],
+   "Celkem za tvou roli": [
+    4.25,
+    3.75,
+    3.5
+   ],
+   "_poznamka": "Role dala celkem 34/30/28 ze 40 (součet osmi kritérií); tady převedeno na stupnici 1 až 5 jako průměr kritérií."
+  }
+ },
+ "avg": {
+  "Scénář 6 (měsíc)": [
+   4.5,
+   4.33,
+   4.0
+  ],
+  "Scénář 2 (rok, kdo co nese)": [
+   5.0,
+   4.17,
+   4.0
+  ],
+  "Scénář 1 (úklid po roce)": [
+   4.83,
+   3.0,
+   3.67
+  ],
+  "Scénář 4 (Anna třídí svoje)": [
+   4.5,
+   3.33,
+   3.5
+  ],
+  "Díry z § 8 zavřené": [
+   5.0,
+   4.0,
+   3.83
+  ],
+  "Čísla sedí na § 11": [
+   4.67,
+   3.67,
+   4.17
+  ],
+  "Čitelnost pro Annu bez výkladu": [
+   4.0,
+   4.17,
+   4.0
+  ],
+  "Mapa unese scénáře 3, 5 a Petrovy funkce": [
+   4.5,
+   4.0,
+   4.67
+  ],
+  "Jeden člověk (F14)": [
+   4.83,
+   2.83,
+   3.83
+  ],
+  "Celkem za tvou roli": [
+   4.82,
+   3.77,
+   3.82
+  ]
+ },
+ "avg_all": {
+  "Celkem za tvou roli": [
+   4.74,
+   3.76,
+   3.77
+  ],
+  "_poznamka": "Průměr celkového skóre všech sedmi rolí. 'avg' jsou průměry devíti obsahových kritérií šesti obsahových rolí."
+ }
+}

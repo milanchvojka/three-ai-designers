@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Case study: three AI designers got the same brief and a panel of seven AI roles compared them blind.">
+<title>The task the panel was given | Three AI designers, one brief</title>
+<link rel="alternate" hreflang="en" href="ukol-rady.html">
+<link rel="alternate" hreflang="cs" href="../../prilohy/ukol-rady.html">
+<link rel="preload" href="../../fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script src="../../head.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Skip to content</a>
+<nav class="nav" aria-label="Pages of the study">
+<div class="wrap">
+<a class="brand" href="../index.html"><span class="znak" aria-hidden="true"><i></i><i></i><i></i></span><span>Three AI designers, one brief</span></a>
+<button type="button" class="menu-tlacitko" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="cary" aria-hidden="true"><i></i><i></i></span></button>
+<div class="nav-links" id="menu">
+<ol>
+<li><a href="../index.html">Introduction</a></li>
+<li><a href="../proces.html">Process</a></li>
+<li><a href="../navrhy.html">Designs</a></li>
+<li><a href="../hodnoceni.html">Evaluation</a></li>
+<li><a href="../vysledek.html">Result</a></li>
+<li><a href="../prilohy/index.html" aria-current="page">Appendices</a></li>
+</ol>
+<a class="pill" data-jazyk href="../../prilohy/ukol-rady.html" lang="cs" hreflang="cs">Česky</a>
+</div>
+</div>
+</nav>
+<main id="obsah">
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<div class="wrap">
+<p class="drobek mono"><a href="index.html">Appendices</a> / the panel’s task</p>
+<h1><span class="r"><span>The task the panel was given</span></span></h1>
+<p class="perex">What the roles read, how they judged and in what form they wrote their output.</p>
+</div>
+</header>
+
+<div class="band"><div class="wrap report">
+<p>You are a member of a panel comparing three designs for the screens of the Finance Inspector app (version 1, household money). The designs are labelled <strong>A</strong>, <strong>B</strong> and <strong>C</strong>. You do not know who drew them or with what, and you are not to find out.</p>
+<h2>What you read (and nothing else)</h2>
+<ol><li>Your role: the file with the role description named in your assignment.</li><li>The design brief (the Czech part). The key sections are § 4 (scenarios and step tables), § 7 (numbers), § 8 (gaps 1 to 7), § 9 (principles), § 10 (constraints), § 11 (sample data), § 12 (frames F0 to F14 and each one’s question) and § 14 (how we compare).</li><li>The designs: folders A, B and C. Each folder has images of the screens (PNG 1280 × 800) and <code>texty.md</code> with the designer’s descriptions and questions. Look at <strong>every image</strong> (the Read tool can display PNG), not just the texts.</li></ol>
+<p><strong>Do not read anything else:</strong> no source files of the designs, nothing outside the design folders, no version history, nothing from the tools’ repositories or from handovers, no screenshots of today’s app, no scenarios. If you found out somewhere what a design was made with, the comparison would lose its point.</p>
+<h2>How you judge</h2>
+<p>You look through the eyes of your role. Do not get held up by small things (a pixel, a shade); look for what has the biggest impact on the person and on the decision. The number of findings is up to you. If something is missing or cropped in a design, say so, but do not treat it as the main thing unless it changes whether the screen works.</p>
+<p>Walk through the scenarios in the order <strong>6, 2, 1, 4</strong>, step by step (the tables in § 4), and answer for each design:</p>
+<ol><li>Where does the person start, and is it obvious?</li><li>How many steps to the goal?</li><li>Is the gap from § 8 closed? yes / partly / no</li><li>Does anything break § 7, § 9 or § 10?</li><li>Can Anna read it without an explanation?</li></ol>
+<p>Then, overall for the design:</p>
+<ul><li>does the map (F0) have room for scenarios 3 and 5 and Petr’s features without a rework?</li><li>does it make sense for one person (F14)?</li><li>do the numbers add up and match § 11? (recalculate at least the main numbers in F1, F5, F6)</li><li>how many questions did the design leave open, and how sensibly did it decide the rest? Invented numbers that the brief does not give are not an error if they are admitted; if they are not admitted or contradict § 11, they are.</li></ul>
+<h2>Output</h2>
+<p>Write the whole output to a file named after your role in this form, in Czech, without em dashes, without meta-comments:</p>
+<pre># &lt;Role&gt;: comparing A, B, C
+
+## Verdict
+Three sentences: which design you would take, why, and what to carry over from the others.
+
+## Scores (1 = does not work, 5 = excellent)
+| Criterion | A | B | C |
+|---|---|---|---|
+| Scenario 6 (month) | | | |
+| Scenario 2 (year, who covers what) | | | |
+| Scenario 1 (cleanup after a year) | | | |
+| Scenario 4 (Anna sorts her own) | | | |
+| Gaps from § 8 closed | | | |
+| Numbers match § 11 | | | |
+| Readable for Anna without an explanation | | | |
+| The map has room for scenarios 3 and 5 and Petr’s features | | | |
+| One person (F14) | | | |
+| **Overall for your role** | | | |
+
+## By scenario
+Briefly, scenario by scenario, answers to questions 1 to 5 for A, B, C.
+
+## Findings by severity
+Numbered, the most serious first. Each one: [design, image file] “quote from the screen or text” → problem → proposal.
+
+## What to carry over
+Specific solutions from the designs that the winner should take (design, file, what exactly).</pre>
+<p>In your reply (outside the file), write only the verdict and the line “Overall for your role”.</p>
+<p class="aside">The task given to each of the six content roles, without the paths to files on disk and translated from Czech. Each role also got a description of its point of view.</p>
+<h2>The visual designer’s task</h2>
+<p>The seventh role worked under the same conditions: blind, with the same images, texts and brief, plus the tokens of the starting kit. But it did not walk through the scenarios step by step. It judged form on eight criteria (visual hierarchy, typography and numbers, spacing and grid, colour with meaning and contrast, charts and data visualisation, consistency across screens, keeping to the starting kit, density and calm of the screen) and dealt with content only where form helps or hurts understanding. Its output had the same shape: a verdict, scores, short notes by screen, findings by severity and what to carry over.</p>
+</div></div>
+
+</main>
+<footer class="zaver">
+<canvas class="pole" data-pole="#ff77aa #f05a95 #ffd3e4" data-sila=".75" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>Back to the start?</h2>
+<a class="btn btn-dark" href="../index.html">Introduction</a>
+<div class="paticka"><p class="mono">Case study · December 2026<span class="tecka"> · </span><a href="https://www.linkedin.com/in/milan-chvojka-382a9b18/" target="_blank" rel="noopener">Milan Chvojka</a></p>
+<p class="kredit">Finance Inspector was started by Petr, who still contributes to it.</p></div>
+</div>
+</footer>
+</body>
+</html>

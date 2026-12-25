@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+test-results/
+playwright-report/
+snimky/
+stavba/soukroma-slova.txt
+stavba/chybi-preklad.json
+.DS_Store

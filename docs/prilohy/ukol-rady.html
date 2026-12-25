@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Případová studie: tři AI designéři dostali totéž zadání a sedmičlenná rada AI rolí je naslepo srovnala.">
+<title>Jak zněl úkol rady | Tři AI designéři, jedno zadání</title>
+<link rel="alternate" hreflang="cs" href="ukol-rady.html">
+<link rel="alternate" hreflang="en" href="../en/prilohy/ukol-rady.html">
+<link rel="preload" href="../fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../head.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<nav class="nav" aria-label="Stránky studie">
+<div class="wrap">
+<a class="brand" href="../index.html"><span class="znak" aria-hidden="true"><i></i><i></i><i></i></span><span>Tři AI designéři, jedno zadání</span></a>
+<button type="button" class="menu-tlacitko" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="cary" aria-hidden="true"><i></i><i></i></span></button>
+<div class="nav-links" id="menu">
+<ol>
+<li><a href="../index.html">Úvod</a></li>
+<li><a href="../proces.html">Postup</a></li>
+<li><a href="../navrhy.html">Návrhy</a></li>
+<li><a href="../hodnoceni.html">Hodnocení</a></li>
+<li><a href="../vysledek.html">Výsledek</a></li>
+<li><a href="../prilohy/index.html" aria-current="page">Přílohy</a></li>
+</ol>
+<a class="pill" data-jazyk href="../en/prilohy/ukol-rady.html" lang="en" hreflang="en">English</a>
+</div>
+</div>
+</nav>
+<main id="obsah">
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<div class="wrap">
+<p class="drobek mono"><a href="index.html">Přílohy</a> / jak zněl úkol rady</p>
+<h1><span class="r"><span>Jak zněl úkol rady</span></span></h1>
+<p class="perex">Co role četly, jak hodnotily a v jakém tvaru psaly výstup.</p>
+</div>
+</header>
+
+<div class="band"><div class="wrap report">
+<p>Jsi člen rady, která srovnává tři návrhy obrazovek aplikace Finance Inspector (verze 1, peníze domácnosti). Návrhy jsou označené <strong>A</strong>, <strong>B</strong> a <strong>C</strong>. Nevíš, kdo je nakreslil ani čím, a nemáš to zjišťovat.</p>
+<h2>Co čteš (a nic jiného)</h2>
+<ol><li>Svou roli: soubor s popisem role uvedený v tvém zadání.</li><li>Zadání návrhu (česká část). Klíčové jsou § 4 (scénáře a tabulky kroků), § 7 (čísla), § 8 (díry 1 až 7), § 9 (zásady), § 10 (omezení), § 11 (ukázková data), § 12 (framy F0 až F14 a otázka každého) a § 14 (jak srovnáváme).</li><li>Návrhy: složky A, B a C. V každé složce jsou obrázky obrazovek (PNG 1280 × 800) a <code>texty.md</code> s popisy a otázkami designéra. Prohlédni si <strong>každý obrázek</strong> (nástroj Read umí PNG zobrazit), ne jen texty.</li></ol>
+<p><strong>Nečti nic jiného:</strong> žádné zdrojové soubory návrhů, nic mimo složky návrhů, žádnou historii verzí, nic z repozitářů nástrojů ani z předávek, žádné snímky dnešní aplikace, žádné scénáře. Kdyby ses někde dozvěděl, čím který návrh vznikl, srovnání by ztratilo smysl.</p>
+<h2>Jak hodnotíš</h2>
+<p>Díváš se očima své role. Nezdržuj se drobnostmi (pixel, odstín), hledej, co má na člověka a na rozhodnutí největší dopad. Počet nálezů je na tobě. Když u návrhu něco chybí nebo je ořezané, řekni to, ale neber to za hlavní věc, pokud to nemění, jestli obrazovka funguje.</p>
+<p>Projdi scénáře v pořadí <strong>6, 2, 1, 4</strong> krok po kroku (tabulky v § 4) a u každého návrhu odpověz:</p>
+<ol><li>Kde člověk začne a je to zřejmé?</li><li>Kolik kroků do cíle?</li><li>Je díra z § 8 zavřená? ano / z části / ne</li><li>Porušuje něco § 7, § 9 nebo § 10?</li><li>Přečte to Anna bez výkladu?</li></ol>
+<p>Pak celkem za návrh:</p>
+<ul><li>unese mapa (F0) scénáře 3 a 5 a Petrovy funkce bez předělávky?</li><li>dává smysl jednomu člověku (F14)?</li><li>sčítají se čísla a sedí na § 11? (přepočítej aspoň hlavní čísla F1, F5, F6)</li><li>kolik otázek návrh nechal otevřených a jak rozumně rozhodl ostatní? Vymyšlená čísla, která zadání nedává, nejsou chyba, pokud jsou přiznaná; nepřiznaná nebo v rozporu s § 11 ano.</li></ul>
+<h2>Výstup</h2>
+<p>Zapiš celý výstup do souboru se jménem své role v tomto tvaru, česky, bez dlouhých pomlček, bez meta-komentářů:</p>
+<pre># &lt;Role&gt;: srovnání A, B, C
+
+## Verdikt
+Tři věty: který návrh bys vzal, proč, a co z ostatních přenést.
+
+## Skóre (1 = nefunguje, 5 = výborné)
+| Kritérium | A | B | C |
+|---|---|---|---|
+| Scénář 6 (měsíc) | | | |
+| Scénář 2 (rok, kdo co nese) | | | |
+| Scénář 1 (úklid po roce) | | | |
+| Scénář 4 (Anna třídí svoje) | | | |
+| Díry z § 8 zavřené | | | |
+| Čísla sedí na § 11 | | | |
+| Čitelnost pro Annu bez výkladu | | | |
+| Mapa unese scénáře 3, 5 a Petrovy funkce | | | |
+| Jeden člověk (F14) | | | |
+| **Celkem za tvou roli** | | | |
+
+## Po scénářích
+Krátce, scénář po scénáři, odpovědi na otázky 1 až 5 pro A, B, C.
+
+## Nálezy podle závažnosti
+Číslované, nejzávažnější první. Každý: [návrh, soubor obrázku] „citace z obrazovky nebo textu“ → problém → návrh.
+
+## Co přenést
+Konkrétní řešení z návrhů, která by měl vítěz převzít (návrh, soubor, co přesně).</pre>
+<p>Do odpovědi (mimo soubor) napiš jen verdikt a řádek „Celkem za tvou roli“.</p>
+<p class="aside">Úkol, který dostala každá ze šesti obsahových rolí, jen bez cest k souborům na disku. Každá role k němu dostala ještě popis svého úhlu pohledu.</p>
+<h2>Úkol vizuálního designéra</h2>
+<p>Sedmá role dostala stejné podmínky: naslepo, stejné obrázky, texty a zadání, navíc tokeny výchozí sady. Neprocházela ale scénáře krok po kroku. Hodnotila formu v osmi kritériích (vizuální hierarchie, typografie a čísla, mezery a mřížka, barva s významem a kontrast, grafy a vizualizace dat, konzistence napříč obrazovkami, držení výchozí sady, hustota a klid obrazovky) a obsah řešila jen tam, kde forma pomáhá nebo škodí pochopení. Výstup měla ve stejném tvaru: verdikt, skóre, krátce po obrazovkách, nálezy podle závažnosti a co přenést.</p>
+</div></div>
+
+</main>
+<footer class="zaver">
+<canvas class="pole" data-pole="#ff77aa #f05a95 #ffd3e4" data-sila=".75" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>Zpátky na začátek?</h2>
+<a class="btn btn-dark" href="../index.html">Úvod</a>
+<div class="paticka"><p class="mono">Případová studie · prosinec 2026<span class="tecka"> · </span><a href="https://www.linkedin.com/in/milan-chvojka-382a9b18/" target="_blank" rel="noopener">Milan Chvojka</a></p>
+<p class="kredit">Aplikaci Finance Inspector založil Petr, který se na ní podílí i dál.</p></div>
+</div>
+</footer>
+</body>
+</html>

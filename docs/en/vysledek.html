@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Case study: three AI designers got the same brief and a panel of seven AI roles compared them blind.">
+<title>Result | Three AI designers, one brief</title>
+<link rel="alternate" hreflang="en" href="vysledek.html">
+<link rel="alternate" hreflang="cs" href="../vysledek.html">
+<link rel="preload" href="../fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../head.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Skip to content</a>
+<nav class="nav" aria-label="Pages of the study">
+<div class="wrap">
+<a class="brand" href="index.html"><span class="znak" aria-hidden="true"><i></i><i></i><i></i></span><span>Three AI designers, one brief</span></a>
+<button type="button" class="menu-tlacitko" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="cary" aria-hidden="true"><i></i><i></i></span></button>
+<div class="nav-links" id="menu">
+<ol>
+<li><a href="index.html">Introduction</a></li>
+<li><a href="proces.html">Process</a></li>
+<li><a href="navrhy.html">Designs</a></li>
+<li><a href="hodnoceni.html">Evaluation</a></li>
+<li><a href="vysledek.html" aria-current="page">Result</a></li>
+<li><a href="prilohy/index.html">Appendices</a></li>
+</ol>
+<a class="pill" data-jazyk href="../vysledek.html" lang="cs" hreflang="cs">Česky</a>
+</div>
+</div>
+</nav>
+<main id="obsah">
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1><span class="r"><span>Result</span></span></h1>
+<p class="perex">Only after the verdict was it revealed which tool had drawn which design. The winner was the agent that drew directly in the Pen app. It was also the fastest.</p>
+</div>
+</header>
+
+
+<section class="band" aria-labelledby="h-odkryti">
+<div class="wrap">
+<h2 id="h-odkryti" class="prose">The reveal</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col">Design</th><th scope="col">Tool</th><th scope="col" class="num">Score</th><th scope="col" class="num">F0 and F1</th><th scope="col" class="num">F2 to F14</th><th scope="col" class="num">Total</th><th scope="col" class="num">Rounds</th><th scope="col" class="num">Screens</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="L L-A">A</span></th><td><strong>Pen, with the agent directly in the Pen app</strong></td><td class="num best">4.74</td><td class="num">3 min 18 s</td><td class="num">14 min 4 s</td><td class="num best">17 min 22 s</td><td class="num">2</td><td class="num">20</td></tr>
+<tr><th scope="row"><span class="L L-B">B</span></th><td><strong>Design OS</strong>, a system of prototypes in code (React and shadcn) that Milan built</td><td class="num">3.76</td><td class="num">7 min 45 s</td><td class="num">15 min 35 s</td><td class="num">23 min 20 s</td><td class="num">2</td><td class="num">20</td></tr>
+<tr><th scope="row"><span class="L L-C">C</span></th><td><strong>Pen driven from Claude Code over MCP</strong> (an agent in the terminal controls Pen from outside)</td><td class="num">3.77</td><td class="num">6 min 5 s</td><td class="num">13 min 44 s</td><td class="num">19 min 49 s</td><td class="num">2</td><td class="num">16</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cols">
+<figure class="chart">
+<svg class="viz" viewBox="0 0 500 200" role="img" aria-labelledby="time2-t time2-d">
+<title id="time2-t">Drawing time by step</title>
+<desc id="time2-d">A: F0 and F1 3 min 18 s, F2 to F14 14 min 4 s, total 17 min 22 s; B: F0 and F1 7 min 45 s, F2 to F14 15 min 35 s, total 23 min 20 s; C: F0 and F1 6 min 5 s, F2 to F14 13 min 44 s, total 19 min 49 s.</desc>
+<line class="grid" x1="34.0" y1="8" x2="34.0" y2="174"/>
+<text class="muted" x="34.0" y="192" font-size="13" text-anchor="middle">0 min</text>
+<line class="grid" x1="107.2" y1="8" x2="107.2" y2="174"/>
+<text class="muted" x="107.2" y="192" font-size="13" text-anchor="middle">5 min</text>
+<line class="grid" x1="180.4" y1="8" x2="180.4" y2="174"/>
+<text class="muted" x="180.4" y="192" font-size="13" text-anchor="middle">10 min</text>
+<line class="grid" x1="253.6" y1="8" x2="253.6" y2="174"/>
+<text class="muted" x="253.6" y="192" font-size="13" text-anchor="middle">15 min</text>
+<line class="grid" x1="326.8" y1="8" x2="326.8" y2="174"/>
+<text class="muted" x="326.8" y="192" font-size="13" text-anchor="middle">20 min</text>
+<line class="grid" x1="400.0" y1="8" x2="400.0" y2="174"/>
+<text class="muted" x="400.0" y="192" font-size="13" text-anchor="middle">25 min</text>
+<text x="22" y="42" font-size="15" font-weight="600" text-anchor="end">A</text>
+<rect class="fa" x="34" y="20" width="48.3" height="32"><title>F0 and F1: 3 min 18 s</title></rect>
+<rect class="fa-soft" x="82.3" y="20" width="205.9" height="32"><title>F2 to F14: 14 min 4 s</title></rect>
+<rect class="sa" fill="none" x="82.3" y="20.5" width="205.9" height="31" stroke-width="1"/>
+<text x="298.2" y="41" font-size="14" font-weight="700">17 min 22 s</text>
+<text x="22" y="94" font-size="15" font-weight="600" text-anchor="end">B</text>
+<rect class="fb" x="34" y="72" width="113.5" height="32"><title>F0 and F1: 7 min 45 s</title></rect>
+<rect class="fb-soft" x="147.5" y="72" width="228.1" height="32"><title>F2 to F14: 15 min 35 s</title></rect>
+<rect class="sb" fill="none" x="147.5" y="72.5" width="228.1" height="31" stroke-width="1"/>
+<text x="385.6" y="93" font-size="14" font-weight="700">23 min 20 s</text>
+<text x="22" y="146" font-size="15" font-weight="600" text-anchor="end">C</text>
+<rect class="fc" x="34" y="124" width="89.1" height="32"><title>F0 and F1: 6 min 5 s</title></rect>
+<rect class="fc-soft" x="123.1" y="124" width="201.1" height="32"><title>F2 to F14: 13 min 44 s</title></rect>
+<rect class="sc" fill="none" x="123.1" y="124.5" width="201.1" height="31" stroke-width="1"/>
+<text x="334.1" y="145" font-size="14" font-weight="700">19 min 49 s</text>
+</svg>
+<figcaption>Time by step. The solid part is the map and the first screen, the lighter part thirteen more frames. The agents recorded the times themselves from the system clock.</figcaption>
+</figure>
+<div class="prose">
+<p>The tools differed most in the first step: Pen in its app drew the map and the month in 3 min 18 s, Design OS in 7 min 45 s. In the second step all three were within two minutes of each other.</p>
+<p>Rounds were counted the same way for everyone: every message from a person is a round, including the one that started the step. Both Pens reported 0 rounds because they took the opening message as the brief; the table has them recounted. No design received any other message during a step.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-nastroje">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-nastroje">What the comparison says about the tools</h2>
+<ul>
+<li><strong>Pen with the agent directly in the app won and was also the fastest.</strong> 17 min 22 s in total.</li>
+<li><strong>Pen driven from Claude Code and Design OS came out almost equal in quality</strong> (3.77 and 3.76). Pen from Claude Code was three and a half minutes faster but did worst in the visual review (28 out of 40, against 30 for Design OS and 34 for Pen in its app).</li>
+<li><strong>It confirmed what Milan had seen in another project:</strong> Pen driven from Claude Code draws worse than Pen in its own app, even with the same brief, kit, data and number of rounds.</li>
+<li><strong>The main difference was not in the look.</strong> All three started from the same kit, and the visual designer scored them equally for keeping to it. A leads on form, but only half a point ahead of B. The big difference was in how faithfully the designer read the brief: whether it draws the situation exactly as the scenario has it, or simplifies it to an easier one.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-vyhrady">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-vyhrady">Limits of the study</h2>
+<p>The result is clear, but it rests on a small sample. This is what to know before drawing general conclusions from it.</p>
+<ul>
+<li><strong>One run, one brief.</strong> The difference between B and C (0.01) is noise. A’s lead holds with all seven roles; with the six content roles it is about one point.</li>
+<li><strong>The panel is made of AI roles, not people.</strong> The partner the app is written for has not seen the designs yet.</li>
+<li><strong>The blindness was not perfect.</strong> At the start the tech lead listed the contents of the working folder and saw the names of the subfolders and of the file with the assignment. It did not open the assignment. The number of screens may have been a hint too (C has 16). But all seven roles put A first, so one role does not change the result.</li>
+<li><strong>The visual designer judged later.</strong> It joined after the six content roles had given their verdicts, but blind, with the same images and without knowing their conclusions.</li>
+<li><strong>A invented more numbers</strong> that the brief does not give (412 payments, 148 in the move, 286 of Anna’s payments) and admitted all of them in its questions. The panel did not treat invented numbers as an error as long as they were admitted and did not contradict the sample data. But the richer data may have helped A draw a more faithful state.</li>
+<li><strong>The agents’ own checks were not reliable.</strong> A claimed that nothing was cut off, but one cut-off element was found after saving. C had two. It did not affect the evaluation.</li>
+<li><strong>The agents recorded the times themselves</strong> from the system clock. Rounds are recounted the same way for everyone.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-pouceni">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-pouceni">Lessons for working with AI designers</h2>
+<p>What I am taking from the experiment into further projects. These are not rules, just experience from one well-prepared run.</p>
+<ol class="ikroky">
+<li><strong>Watch the state, not the screen</strong> All three drew the “After loading statements” frame. Only one drew it in the situation that mattered: after a year, with hundreds of payments and a broken file. The others chose an easier case that looks finished and tests nothing. When you review, ask whether the screen shows the situation from the scenario.</li>
+<li><strong>A brief built on scenarios gives you a measure</strong> Because every frame had a question and a scenario in the brief, a deviation could be found and named. With a list of screens, B and C would have passed.</li>
+<li><strong>A locked look takes taste out as a variable</strong> The same kit from the app’s code moved the comparison from the look to structure and reading the brief. All three kept to the starting kit equally well; the differences in form that remained were in hierarchy, charts and density.</li>
+<li><strong>Let the designer admit what it made up</strong> The list of questions and decisions at the end of a design showed where the AI had added numbers or features with nothing to support them. It made additions such as the switch “Larger type for two” visible, so they could be decided on.</li>
+<li><strong>Do not trust an agent’s own check</strong> “Nothing is cut off” was not true even for the winner. Do the check after saving yourself.</li>
+<li><strong>Several blind roles, but read the agreements</strong> Individual scores vary with how strict a role is. A finding several roles reach independently is a strong signal. Staying blind is harder than it seems: a folder name is enough.</li>
+<li><strong>Speed did not come at the cost of quality here</strong> The fastest design was also the best. Over fifteen screens, a few minutes’ difference matters less than whether the designer drew what it was supposed to.</li>
+<li><strong>An AI panel does not replace the person you design for</strong> The roles estimated whether Anna can read the numbers without an explanation. Only a conversation with her will tell.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-dal">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-dal">Next steps</h2>
+<ol>
+<li>Take design A as the base.</li>
+<li>Decide the eight open questions from the <a href="hodnoceni.html#h-ceka">Evaluation</a> page.</li>
+<li>One round of fixes: A gets the parts taken from B and C, and these decisions.</li>
+<li>Show selected screens to the partner and let her say out loud what she reads in them.</li>
+<li>Then the technical specification and the build.</li>
+</ol>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="zaver">
+<canvas class="pole" data-pole="#ff77aa #f05a95 #ffd3e4" data-sila=".75" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>What exactly did the panel write?</h2>
+<a class="btn btn-dark" href="prilohy/index.html">Appendices</a>
+<p class="zpet"><a href="hodnoceni.html">Back: Evaluation</a></p>
+<div class="paticka"><p class="mono">Case study · December 2026<span class="tecka"> · </span><a href="https://www.linkedin.com/in/milan-chvojka-382a9b18/" target="_blank" rel="noopener">Milan Chvojka</a></p>
+<p class="kredit">Finance Inspector was started by Petr, who still contributes to it.</p></div>
+</div>
+</footer>
+</body>
+</html>

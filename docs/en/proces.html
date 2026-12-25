@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Case study: three AI designers got the same brief and a panel of seven AI roles compared them blind.">
+<title>Process | Three AI designers, one brief</title>
+<link rel="alternate" hreflang="en" href="proces.html">
+<link rel="alternate" hreflang="cs" href="../proces.html">
+<link rel="preload" href="../fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../head.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Skip to content</a>
+<nav class="nav" aria-label="Pages of the study">
+<div class="wrap">
+<a class="brand" href="index.html"><span class="znak" aria-hidden="true"><i></i><i></i><i></i></span><span>Three AI designers, one brief</span></a>
+<button type="button" class="menu-tlacitko" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="cary" aria-hidden="true"><i></i><i></i></span></button>
+<div class="nav-links" id="menu">
+<ol>
+<li><a href="index.html">Introduction</a></li>
+<li><a href="proces.html" aria-current="page">Process</a></li>
+<li><a href="navrhy.html">Designs</a></li>
+<li><a href="hodnoceni.html">Evaluation</a></li>
+<li><a href="vysledek.html">Result</a></li>
+<li><a href="prilohy/index.html">Appendices</a></li>
+</ol>
+<a class="pill" data-jazyk href="../proces.html" lang="cs" hreflang="cs">Česky</a>
+</div>
+</div>
+</nav>
+<main id="obsah">
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1><span class="r"><span>Process</span></span></h1>
+<p class="perex">The comparison only made sense if all three designers started from the same place and were judged the same way. This page describes how the brief came about, what the designers were given and which rules applied.</p>
+</div>
+</header>
+
+
+<section class="band" aria-labelledby="h-gdd">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-gdd">From scenarios to a comparison</h2>
+<p>The project follows Goal-Directed Design (Kim Goodwin, <i>Designing for the Digital Age</i>). In this method, screens are not the start but only the fifth step. People, their goals and their situations come first.</p>
+</div>
+<ol class="ikroky">
+<li><strong>Scenarios</strong>Stories about who uses the app, in what situation and what they want. No screens. Under each one there is a table: a sentence from the scenario, what the person needs to know, what they need to do, which constraints apply.</li>
+<li><strong>Information model</strong>The things people work with in the app (person, account, statement, payment, transfer, category, period…) and what they do with them.</li>
+<li><strong>Walkthrough</strong>Today’s app was walked through the scenarios step by step. That showed what works and should stay, and seven gaps the new design has to close.</li>
+<li><strong>Brief</strong>One document for all three designers: goals, scenarios, rules for numbers, sample data and a list of frames.</li>
+<li><strong>Design</strong>Three designs, in parallel and independently.</li>
+<li><strong>Comparison</strong>Seven roles, blind, each on its own. The designer decides.</li>
+</ol>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-proc">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-proc">Why a new brief</h2>
+<p>The previous brief, from mid-December, turned out badly: the app that got built differed from the prototype on almost every screen and stayed hard to read. The new brief removes five causes.</p>
+<ol class="ikroky">
+<li><strong>A list of fixes instead of goals</strong> The drawing followed today’s menu, so the structure stayed and only the details improved. Now the brief starts with goals and scenarios, and the menu is up to the design.</li>
+<li><strong>No people and no reasons</strong> No personas or scenarios, just hundreds of rules with codes. Now every requirement has a story.</li>
+<li><strong>No measure of a finished design</strong> Now every design is walked through the scenarios with the same check.</li>
+<li><strong>Everything at once</strong> Every state in light and dark and in two sizes; a round of fixes took 20 to 36 minutes and no attention was left for structure. Now only the main state is drawn, in the light appearance.</li>
+<li><strong>Prototype, brief and code drifted apart</strong> Now the brief says what is fixed and what is up to the design, and everyone gets the same sample data.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-app">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-app">What the app is</h2>
+<p>Finance Inspector reads bank statements (Česká spořitelna, Fio, Air Bank, Moneta, KB, mBank), recognises transfers between your own accounts, sorts payments into categories using rules and by learning from the payee, and shows how much money the household has, where it goes and who pays for what. The statements are the truth; people only make decisions on top of them. Nobody types payments in by hand.</p>
+<p>How we will know the app has helped:</p>
+<ol type="a">
+<li>the household has an agreement about who pays for what, or a conscious decision not to have one;</li>
+<li>cleaning up after a longer break takes three hours at most;</li>
+<li>the partner, who does not deal with finances today, can read the main numbers without an explanation.</li>
+</ol>
+<p>The third measure matters most for the design. Every screen decides it.</p>
+</div>
+</div>
+</section>
+
+<section class="band dark" aria-labelledby="h-lide">
+<canvas class="pole" data-pole="#17191e #2e1022 #ff77aa" data-sila=".3" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="prose">
+<h2 id="h-lide">The people and four scenarios</h2>
+<p>The scenarios describe a real household. The screens show a made-up one: Ben and Anna with two daughters and invented numbers. Ben downloads statements, tidies categories and makes decisions; he is registered for VAT, saves money and works on a Mac. Anna works on Windows, downloads statements when Ben asks her to, does not deal with finances today and is a little afraid of what she will see. She is the first tester: if she cannot understand something without an explanation, the design has failed. The app also has to make sense to someone who uses it alone.</p>
+</div>
+<div class="umi-row dva">
+<div><h3>Scenario 6: once a month</h3><p>Ben and Anna download statements and sort whatever is new. Then they look at how much came in, went out and was left compared with a usual month. When something is different, they break the difference down to individual payments and fix a wrongly sorted payment on the spot. The most common use.</p></div>
+<div><h3>Scenario 2: how things really are</h3><p>Their first look at a whole year together: how much they received and spent, how much was left and where it was saved. Who covered what from their own money, including the money they send each other. A transfer that was not for the household, such as a gift, gets marked once. At the end they want to know: do we pay roughly half each?</p></div>
+<div><h3>Scenario 1: cleanup after a year</h3><p>Ben comes back to the finances after a year. He wants to know straight away whether everything loaded and how much work is waiting. He does not want to go payment by payment, so he moves whole groups at once, and before he does he wants to see how many payments it will affect.</p></div>
+<div><h3>Scenario 4: Anna sorts her own</h3><p>Anna and Ben sit at one computer and sort Anna’s payments. When they are not sorting together, Anna takes the data to her Windows computer, on a USB stick for example, without the internet. While she has it, Ben can only read.</p></div>
+</div>
+<p class="prose">Scenarios 3 (investments) and 5 (subscriptions) come later. They were not drawn, but the app map has to leave room for them. The same goes for three features that Petr, the app’s author, added and that the scenarios do not cover: lists of payments to be reimbursed, the George category set and the summary for a partner. The brief calls them “Petr’s features”.</p>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-cisla">
+<div class="wrap">
+<div class="cols">
+<div>
+<h2 id="h-cisla">Rules for numbers</h2>
+<p>The design decides how to show numbers, not how they are calculated. Left over is always income minus spending, broken down into saved, the change on current accounts and an unexplained remainder. “Covered from own money” is paid + sent to the other person − received from the other person.</p>
+<ul>
+<li>Every number can be broken down to payments, and the parts add up to the whole.</li>
+<li>When statements are missing, the number is not shown as a number. Words say what is missing and how to fix it. The split between people is not shown at all.</li>
+<li>A negative share, or a share over 100%, is never shown as a number, always in words.</li>
+<li>Facts without judgement: “Ben covers 63% and has 67% of the income”, never “Anna pays less”.</li>
+<li>Transfers between people are neither spending nor income.</li>
+<li>A yearly payment stays in the month it went out. It is not spread over the year.</li>
+</ul>
+</div>
+<div>
+<h2 id="h-diry">Seven gaps</h2>
+<p>Walking today’s app through the scenarios found seven places where a scenario gets stuck. The design had to close them.</p>
+<ol>
+<li>A month without one person’s statements looks complete.</li>
+<li>“Who covered what from their own money” does not exist, and a transfer that was not for the household cannot be marked.</li>
+<li>Left over is not broken down, and payments into investments sit among spending.</li>
+<li>VAT in income, a comparison of people without VAT and taxes by recipient are all missing.</li>
+<li>Categories have no area (housing, kids…) and no “for whom”.</li>
+<li>There is no way to move a group of payments at once.</li>
+<li>There is no way to hand the data over to the other person.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-sada">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-sada">The same starting kit for everyone</h2>
+<p>If each designer had started from different colours and components, the panel would have been comparing taste. So before any drawing, the same starting kit was built in every tool and the look was locked: a design changes the structure and content, not the brand.</p>
+<p><strong>The source of truth was the app’s code</strong>, not any of the tools, because the code is what gets built on. The kit contained:</p>
+<ul>
+<li>colours and other tokens for the light and dark appearance, colours for people and charts, the Figtree typeface, corner radii and spacing;</li>
+<li>basic shadcn components in the same preset as the app (buttons, fields, tables, menus, dialogs, side panel…) and a badge from the ReUI library;</li>
+<li>composite parts of the app: the window frame with the menu, the page header with the person and period controls, a large number compared with the usual one, a row with a bar, a statement coverage bar, a payment row, a warning, a confirmation with Undo.</li>
+</ul>
+<p><strong>Checking the match:</strong> the kits from all the tools were rendered on one sheet, every element in light and dark, next to screenshots of the real app. Differences were fixed to match the code, and drawing started only after approval. The time spent building the kit did not count towards the speed comparison.</p>
+<p>Each design assembled the new elements the scenarios need (such as the “covered from own money” breakdown or the “Anna has the data” state) from the kit. It did not invent new basic components.</p>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-ramy">
+<div class="wrap">
+<div class="cols">
+<div class="prose">
+<h2 id="h-ramy">What was drawn</h2>
+<p>Fifteen frames, F0 to F14. In the brief, each has a scenario question it answers and a gap it closes. Only the main state, the light appearance, a 1280 × 800 window. Each frame came with a short description, and the design ended with a list of its questions and decisions.</p>
+<p>Where the brief said nothing, the designer was to make a sensible decision and write it down among the questions, not quietly invent a rule. Numbers only from the sample data. If one was missing, the designer was to derive it and say so.</p>
+<p>What exactly each frame has to show is on the <a href="navrhy.html">Designs</a> page, next to every screen.</p>
+</div>
+<div class="table-wrap">
+<table>
+<caption>Frames F0 to F14</caption>
+<thead><tr><th scope="col">Frame</th><th scope="col">Name</th></tr></thead>
+<tbody><tr><th scope="row" class="code">F0</th><td>App map</td></tr><tr><th scope="row" class="code">F1</th><td>Month: how are we doing</td></tr><tr><th scope="row" class="code">F2</th><td>A month with missing statements</td></tr><tr><th scope="row" class="code">F3</th><td>What’s new and sorting it</td></tr><tr><th scope="row" class="code">F4</th><td>Why the month is different, and fixing it on the spot</td></tr><tr><th scope="row" class="code">F5</th><td>Year: how things really are</td></tr><tr><th scope="row" class="code">F6</th><td>Who covers what</td></tr><tr><th scope="row" class="code">F7</th><td>A transfer that was not for the household</td></tr><tr><th scope="row" class="code">F8</th><td>Shared costs by area and child</td></tr><tr><th scope="row" class="code">F9</th><td>After loading statements</td></tr><tr><th scope="row" class="code">F10</th><td>Values of accounts without statements</td></tr><tr><th scope="row" class="code">F11</th><td>Bulk move</td></tr><tr><th scope="row" class="code">F12</th><td>Sorting together</td></tr><tr><th scope="row" class="code">F13</th><td>Handing over the data</td></tr><tr><th scope="row" class="code">F14</th><td>One person</td></tr></tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-postup">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-postup">Two steps and the fairness rules</h2>
+<p>The three designers worked in parallel and independently, each in its own copy of the kit. One drew in a system of prototypes in code, two in Pen. The panel did not know which was which.</p>
+<ol>
+<li><strong>Step 1: F0 and F1.</strong> The app map and the month. Structure first.</li>
+<li><strong>Step 2: F2 to F14</strong> in the main state.</li>
+</ol>
+<p>After that comes one round of fixes, and only the winner gets a dark appearance, a small window and further states.</p>
+<h3>Rules</h3>
+<ul>
+<li><strong>Same inputs.</strong> The same brief, the same sample data, the same kit and the same number of rounds. No design received any message during a step other than the one that started it.</li>
+<li><strong>Same timekeeping.</strong> A step starts with the first message or the first tool call and ends when the designer reports “done”. Its own check before that counts; saving and committing do not. Every message from a person is a round.</li>
+<li><strong>Same self-check before “done”.</strong> Nothing is cut off or overlapping; the numbers add up and match the sample data; every frame answers its question.</li>
+<li><strong>Do not name the tool.</strong> No tool names or ways of working in the descriptions and questions, so that the designs could be judged blind.</li>
+<li><strong>Do not look elsewhere.</strong> The brief was complete. The designers did not open the code or today’s app and did not see each other’s work.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band dark" aria-labelledby="h-rada">
+<canvas class="pole" data-pole="#17191e #2e1022 #ff77aa" data-sila=".3" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="prose">
+<h2 id="h-rada">The blind comparison and seven roles</h2>
+<p>Claude assigned the letters A, B and C at random, and the panel did not see which tool was which until it had given its verdict. All the designs were handed over in the same form: images of the screens, and descriptions with questions as text.</p>
+<p>The panel is seven AI roles, each with a distinct point of view. Each ran as a separate agent that knew nothing of the others (the task is in the <a href="prilohy/ukol-rady.html">appendices</a>).</p>
+<p>Six content roles got the same task. They walked through scenarios 6, 2, 1 and 4 step by step and answered five questions for each design: where the person starts, how many steps to the goal, whether the gap is closed, whether anything breaks the rules, and whether Anna can read it without an explanation. Then they gave scores from 1 to 5 on nine criteria.</p>
+<p>The seventh role, the visual designer, joined only after the six content roles had given their verdicts, because none of them had judged the look systematically. It got the same images, the same brief and the same blindness (a copy of folders A, B and C without the file saying which tool was which). It did not walk through the scenarios; it judged form on eight criteria of its own: hierarchy, typography, spacing, colour, charts, consistency, keeping to the starting kit and density.</p>
+</div>
+<div class="umi-row"><div><h3>UX researcher</h3><p>What we really know about the household and what is still a guess.</p></div><div><h3>Goal-Directed Design methodologist</h3><p>Whether the design is enough for the scenarios and the information model, and whether the steps are in the right order.</p></div><div><h3>Partner</h3><p>What she would have to do and what she wants from it herself. Mainly judges whether Anna can read the numbers without an explanation.</p></div><div><h3>Product manager</h3><p>What is core and what can wait, where the design contradicts itself, how big the first version is.</p></div><div><h3>Tech lead</h3><p>Where a wish clashes with how the app works, and where it will break.</p></div><div><h3>Household finance advisor</h3><p>Which questions about household money are missing from the design.</p></div><div><h3>Visual designer</h3><p>Hierarchy, typography, spacing, colour and charts; whether the design keeps to one language and the given kit. Judges form, not scenarios.</p></div></div>
+</div>
+</section>
+
+</main>
+<footer class="zaver">
+<canvas class="pole" data-pole="#ff77aa #f05a95 #ffd3e4" data-sila=".75" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>How did they draw it?</h2>
+<a class="btn btn-dark" href="navrhy.html">Designs</a>
+<p class="zpet"><a href="index.html">Back: Introduction</a></p>
+<div class="paticka"><p class="mono">Case study · December 2026<span class="tecka"> · </span><a href="https://www.linkedin.com/in/milan-chvojka-382a9b18/" target="_blank" rel="noopener">Milan Chvojka</a></p>
+<p class="kredit">Finance Inspector was started by Petr, who still contributes to it.</p></div>
+</div>
+</footer>
+</body>
+</html>

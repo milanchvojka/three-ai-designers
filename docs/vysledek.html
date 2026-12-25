@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Případová studie: tři AI designéři dostali totéž zadání a sedmičlenná rada AI rolí je naslepo srovnala.">
+<title>Výsledek | Tři AI designéři, jedno zadání</title>
+<link rel="alternate" hreflang="cs" href="vysledek.html">
+<link rel="alternate" hreflang="en" href="en/vysledek.html">
+<link rel="preload" href="fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="head.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<nav class="nav" aria-label="Stránky studie">
+<div class="wrap">
+<a class="brand" href="index.html"><span class="znak" aria-hidden="true"><i></i><i></i><i></i></span><span>Tři AI designéři, jedno zadání</span></a>
+<button type="button" class="menu-tlacitko" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="cary" aria-hidden="true"><i></i><i></i></span></button>
+<div class="nav-links" id="menu">
+<ol>
+<li><a href="index.html">Úvod</a></li>
+<li><a href="proces.html">Postup</a></li>
+<li><a href="navrhy.html">Návrhy</a></li>
+<li><a href="hodnoceni.html">Hodnocení</a></li>
+<li><a href="vysledek.html" aria-current="page">Výsledek</a></li>
+<li><a href="prilohy/index.html">Přílohy</a></li>
+</ol>
+<a class="pill" data-jazyk href="en/vysledek.html" lang="en" hreflang="en">English</a>
+</div>
+</div>
+</nav>
+<main id="obsah">
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1><span class="r"><span>Výsledek</span></span></h1>
+<p class="perex">Až po verdiktu se odkrylo, který návrh nakreslil který nástroj. Vyhrál agent, který kreslil přímo v aplikaci Pen. Byl i nejrychlejší.</p>
+</div>
+</header>
+
+
+<section class="band" aria-labelledby="h-odkryti">
+<div class="wrap">
+<h2 id="h-odkryti" class="prose">Odkrytí</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col">Návrh</th><th scope="col">Nástroj</th><th scope="col" class="num">Skóre</th><th scope="col" class="num">F0 a F1</th><th scope="col" class="num">F2 až F14</th><th scope="col" class="num">Celkem</th><th scope="col" class="num">Kola</th><th scope="col" class="num">Obrazovek</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="L L-A">A</span></th><td><strong>Pen, agent přímo v aplikaci Pen</strong></td><td class="num best">4,74</td><td class="num">3 min 18 s</td><td class="num">14 min 4 s</td><td class="num best">17 min 22 s</td><td class="num">2</td><td class="num">20</td></tr>
+<tr><th scope="row"><span class="L L-B">B</span></th><td><strong>Design OS</strong>, systém prototypů v kódu (React a shadcn), který si Milan postavil</td><td class="num">3,76</td><td class="num">7 min 45 s</td><td class="num">15 min 35 s</td><td class="num">23 min 20 s</td><td class="num">2</td><td class="num">20</td></tr>
+<tr><th scope="row"><span class="L L-C">C</span></th><td><strong>Pen řízený z Claude Code přes MCP</strong> (agent v terminálu ovládá Pen zvenku)</td><td class="num">3,77</td><td class="num">6 min 5 s</td><td class="num">13 min 44 s</td><td class="num">19 min 49 s</td><td class="num">2</td><td class="num">16</td></tr>
+</tbody>
+</table>
+</div>
+<div class="cols">
+<figure class="chart">
+<svg class="viz" viewBox="0 0 500 200" role="img" aria-labelledby="time2-t time2-d">
+<title id="time2-t">Čas návrhu po krocích</title>
+<desc id="time2-d">A: F0 a F1 3 min 18 s, F2 až F14 14 min 4 s, celkem 17 min 22 s; B: F0 a F1 7 min 45 s, F2 až F14 15 min 35 s, celkem 23 min 20 s; C: F0 a F1 6 min 5 s, F2 až F14 13 min 44 s, celkem 19 min 49 s.</desc>
+<line class="grid" x1="34.0" y1="8" x2="34.0" y2="174"/>
+<text class="muted" x="34.0" y="192" font-size="13" text-anchor="middle">0 min</text>
+<line class="grid" x1="107.2" y1="8" x2="107.2" y2="174"/>
+<text class="muted" x="107.2" y="192" font-size="13" text-anchor="middle">5 min</text>
+<line class="grid" x1="180.4" y1="8" x2="180.4" y2="174"/>
+<text class="muted" x="180.4" y="192" font-size="13" text-anchor="middle">10 min</text>
+<line class="grid" x1="253.6" y1="8" x2="253.6" y2="174"/>
+<text class="muted" x="253.6" y="192" font-size="13" text-anchor="middle">15 min</text>
+<line class="grid" x1="326.8" y1="8" x2="326.8" y2="174"/>
+<text class="muted" x="326.8" y="192" font-size="13" text-anchor="middle">20 min</text>
+<line class="grid" x1="400.0" y1="8" x2="400.0" y2="174"/>
+<text class="muted" x="400.0" y="192" font-size="13" text-anchor="middle">25 min</text>
+<text x="22" y="42" font-size="15" font-weight="600" text-anchor="end">A</text>
+<rect class="fa" x="34" y="20" width="48.3" height="32"><title>F0 a F1: 3 min 18 s</title></rect>
+<rect class="fa-soft" x="82.3" y="20" width="205.9" height="32"><title>F2 až F14: 14 min 4 s</title></rect>
+<rect class="sa" fill="none" x="82.3" y="20.5" width="205.9" height="31" stroke-width="1"/>
+<text x="298.2" y="41" font-size="14" font-weight="700">17 min 22 s</text>
+<text x="22" y="94" font-size="15" font-weight="600" text-anchor="end">B</text>
+<rect class="fb" x="34" y="72" width="113.5" height="32"><title>F0 a F1: 7 min 45 s</title></rect>
+<rect class="fb-soft" x="147.5" y="72" width="228.1" height="32"><title>F2 až F14: 15 min 35 s</title></rect>
+<rect class="sb" fill="none" x="147.5" y="72.5" width="228.1" height="31" stroke-width="1"/>
+<text x="385.6" y="93" font-size="14" font-weight="700">23 min 20 s</text>
+<text x="22" y="146" font-size="15" font-weight="600" text-anchor="end">C</text>
+<rect class="fc" x="34" y="124" width="89.1" height="32"><title>F0 a F1: 6 min 5 s</title></rect>
+<rect class="fc-soft" x="123.1" y="124" width="201.1" height="32"><title>F2 až F14: 13 min 44 s</title></rect>
+<rect class="sc" fill="none" x="123.1" y="124.5" width="201.1" height="31" stroke-width="1"/>
+<text x="334.1" y="145" font-size="14" font-weight="700">19 min 49 s</text>
+</svg>
+<figcaption>Čas po krocích. Plná část je mapa a první obrazovka, světlá dalších třináct framů. Časy zapisovali agenti sami podle systémových hodin.</figcaption>
+</figure>
+<div class="prose">
+<p>Nejvíc se nástroje lišily v prvním kroku: Pen v aplikaci nakreslil mapu a měsíc za 3 min 18 s, Design OS za 7 min 45 s. Ve druhém kroku byly všechny tři do dvou minut od sebe.</p>
+<p>Kola se počítala jednotně: každá zpráva člověka je kolo, i ta, kterou krok začal. Oba Peny psaly 0 kol, protože úvodní zprávu braly jako zadání; v tabulce jsou přepočítané. Žádný návrh nedostal během kroku jinou zprávu.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-nastroje">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-nastroje">Co srovnání říká o nástrojích</h2>
+<ul>
+<li><strong>Pen s agentem přímo v aplikaci vyhrál a byl i nejrychlejší.</strong> Celkem 17 min 22 s.</li>
+<li><strong>Pen řízený z Claude Code a Design OS vyšly v kvalitě skoro stejně</strong> (3,77 a 3,76). Pen z Claude Code byl o tři a půl minuty rychlejší, ve vizuálním posudku ale vyšel nejhůř (28 ze 40 proti 30 u Design OS a 34 u Penu v aplikaci).</li>
+<li><strong>Potvrdilo se, co Milan pozoroval v jiném projektu:</strong> Pen řízený z Claude Code kreslí hůř než Pen v aplikaci, i když zadání, sada, data i počet kol byly stejné.</li>
+<li><strong>Hlavní rozdíl nebyl ve vzhledu.</strong> Všechny tři vyšly ze stejné sady a vizuální designér ji u všech hodnotil stejně. Ve formě vede A, ale jen o půl bodu před B. Velký rozdíl byl v tom, jak věrně designér četl zadání: jestli nakreslí situaci přesně podle scénáře, nebo si ji zjednoduší na snazší.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-vyhrady">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-vyhrady">Výhrady k platnosti</h2>
+<p>Výsledek je jasný, ale stojí na malém vzorku. Tohle je potřeba vědět, než z něj člověk vyvodí obecné závěry.</p>
+<ul>
+<li><strong>Jeden běh, jedno zadání.</strong> Rozdíl mezi B a C (0,01) je v šumu. Náskok A se drží u všech sedmi rolí, u šesti obsahových je to asi jeden bod.</li>
+<li><strong>Rada jsou AI role, ne lidé.</strong> Partnerka, pro kterou je aplikace psaná, návrhy zatím neviděla.</li>
+<li><strong>Slepota nebyla dokonalá.</strong> Tech lead na začátku vypsal obsah pracovní složky a viděl názvy podsložek a souboru s přiřazením. Přiřazení neotevřel. Napovídat mohl i počet obrazovek (C jich má 16). Všech sedm rolí ale dalo na první místo A, takže jedna role výsledek nemění.</li>
+<li><strong>Vizuální designér hodnotil až dodatečně.</strong> Přibyl po verdiktu šesti obsahových rolí, ale naslepo, se stejnými obrázky a bez znalosti jejich závěrů.</li>
+<li><strong>A si vymyslel víc čísel</strong>, která zadání nedává (412 plateb, 148 v přesunu, 286 Anniných plateb), a všechna přiznal v otázkách. Rada vymyšlená čísla nebrala za chybu, pokud byla přiznaná a neodporovala ukázkovým datům. Bohatší data ale mohla A pomoct nakreslit věrnější stav.</li>
+<li><strong>Vlastní kontrola agentů nebyla spolehlivá.</strong> A tvrdil, že nic není oříznuté, ale po uložení se našel jeden oříznutý prvek. C měl dva. Na hodnocení to vliv nemělo.</li>
+<li><strong>Časy zapisovali agenti sami</strong> podle systémových hodin. Kola jsou přepočítaná jednotně.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band paper" aria-labelledby="h-pouceni">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-pouceni">Poučení pro práci s AI designéry</h2>
+<p>Co si z experimentu beru pro další projekty. Nejsou to pravidla, jen zkušenost z jednoho dobře připraveného běhu.</p>
+<ol class="ikroky">
+<li><strong>Hlídejte stav, ne obrazovku</strong> Všichni tři nakreslili frame „Po načtení výpisů“. Jen jeden ho nakreslil v situaci, o kterou šlo: po roce, se stovkami plateb a chybným souborem. Ostatní zvolili lehčí případ, který vypadá hotově a nic neověří. Při kontrole se ptejte, jestli obrazovka ukazuje situaci ze scénáře.</li>
+<li><strong>Zadání ze scénářů dává měřítko</strong> Protože každý frame měl v zadání otázku a scénář, šlo odchylku najít a pojmenovat. Se seznamem obrazovek by B a C prošly.</li>
+<li><strong>Zamknutý vzhled vypne vkus jako proměnnou</strong> Stejná sada z kódu aplikace přesunula srovnání ze vzhledu na strukturu a čtení zadání. Výchozí sadu drželi všichni tři stejně dobře; rozdíly ve formě zůstaly v hierarchii, grafech a hustotě.</li>
+<li><strong>Nechte designéra přiznat, co si vymyslel</strong> Seznam otázek a rozhodnutí na konci návrhu ukázal, kde AI doplnila čísla nebo funkce bez opory. Díky němu šlo poznat přidané věci, jako přepínač „Větší písmo pro dva“, a rozhodnout o nich.</li>
+<li><strong>Nevěřte vlastní kontrole agenta</strong> „Nic není oříznuté“ neplatilo ani u vítěze. Kontrolu po uložení dělejte sami.</li>
+<li><strong>Víc rolí naslepo, ale čtěte shody</strong> Jednotlivá skóre kolísají podle přísnosti role. Nález, na kterém se nezávisle sešlo víc rolí, je silný signál. Udržet slepotu je těžší, než se zdá: stačí název složky.</li>
+<li><strong>Rychlost tu nebyla výměnou za kvalitu</strong> Nejrychlejší návrh byl i nejlepší. Rozdíly v řádu minut jsou u patnácti obrazovek méně důležité než to, jestli designér nakreslil to, co měl.</li>
+<li><strong>AI rada nenahradí člověka, pro kterého se navrhuje</strong> Role odhadovaly, jestli Anna přečte čísla bez výkladu. Odpověď dá až rozhovor s ní.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="band" aria-labelledby="h-dal">
+<div class="wrap">
+<div class="prose">
+<h2 id="h-dal">Další kroky</h2>
+<ol>
+<li>Vzít návrh A jako základ.</li>
+<li>Rozhodnout osm otevřených otázek ze stránky <a href="hodnoceni.html#h-ceka">Hodnocení</a>.</li>
+<li>Jedno kolo oprav: A dostane věci převzaté z B a C a tato rozhodnutí.</li>
+<li>Ukázat vybrané obrazovky partnerce a nechat ji nahlas říct, co z nich čte.</li>
+<li>Pak technická specifikace a stavba.</li>
+</ol>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="zaver">
+<canvas class="pole" data-pole="#ff77aa #f05a95 #ffd3e4" data-sila=".75" aria-hidden="true"></canvas>
+<div class="wrap">
+<h2>Co přesně rada napsala?</h2>
+<a class="btn btn-dark" href="prilohy/index.html">Přílohy</a>
+<p class="zpet"><a href="hodnoceni.html">Zpět: Hodnocení</a></p>
+<div class="paticka"><p class="mono">Případová studie · prosinec 2026<span class="tecka"> · </span><a href="https://www.linkedin.com/in/milan-chvojka-382a9b18/" target="_blank" rel="noopener">Milan Chvojka</a></p>
+<p class="kredit">Aplikaci Finance Inspector založil Petr, který se na ní podílí i dál.</p></div>
+</div>
+</footer>
+</body>
+</html>
