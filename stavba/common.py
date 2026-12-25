@@ -131,6 +131,10 @@ def autor():
     return f'<a href="{LINKEDIN}" target="_blank" rel="noopener">Milan Chvojka</a>'
 
 
+def petr(jmeno):
+    return f'<a href="https://www.linkedin.com/in/stedry/" target="_blank" rel="noopener">{jmeno}</a>'
+
+
 def koren(depth):
     """Cesta ke sdíleným souborům (styl, skripty, písma, obrázky); angličtina je o složku níž."""
     return "../" * (depth + (1 if en() else 0))
@@ -225,7 +229,7 @@ def page(slug, title, body, depth=0, scripts=(), description=""):
 <h2>{otazka}</h2>
 <a class="btn btn-dark" href="{up}{cil}">{stranka}</a>{zpet}
 <div class="paticka"><p class="mono">{T("Případová studie · prosinec 2026", "Case study · December 2026")}<span class="tecka"> · </span>{hotove(autor())}</p>
-<p class="kredit">{T("Aplikaci Finance Inspector založil Petr, který se na ní podílí i dál.", "Finance Inspector was started by Petr, who still contributes to it.")}</p></div>
+<p class="kredit">{hotove("I work on Finance Inspector with " + petr("Petr Štědrý") + ".") if en() else "Na aplikaci Finance Inspector spolupracuju s " + petr("Petrem Štědrým") + "."}</p></div>
 </div>
 </footer>
 </body>

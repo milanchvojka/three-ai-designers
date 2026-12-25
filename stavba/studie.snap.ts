@@ -101,7 +101,8 @@ for (const jazyk of ["", "en/"])
       await expect(page).toHaveURL(/vysledek\.html$/);
     }
     await expect(page.getByRole("link", { name: "Milan Chvojka" })).toHaveAttribute("href", "https://www.linkedin.com/in/milan-chvojka-382a9b18/");
-    await expect(page.locator(".kredit")).toContainText("Petr");
+    await expect(page.locator(".kredit")).toHaveText(jazyk ? "I work on Finance Inspector with Petr Štědrý." : "Na aplikaci Finance Inspector spolupracuju s Petrem Štědrým.");
+    await expect(page.locator(".kredit a")).toHaveAttribute("href", "https://www.linkedin.com/in/stedry/");
     await page.locator(".paticka").scrollIntoViewIfNeeded();
     await page.screenshot({ path: `${OUT}paticka-${jazyk ? "en" : "cs"}.png` });
     await page.setViewportSize({ width: 1280, height: 700 });

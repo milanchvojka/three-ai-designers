@@ -60,8 +60,8 @@ for d, _, files in os.walk(OUT):
 
 for rel, p in pages.items():
     for ref in p.refs:
-        if ref == "https://www.linkedin.com/in/milan-chvojka-382a9b18/":
-            continue  # autor v patičce, jediný povolený odkaz ven
+        if ref in ("https://www.linkedin.com/in/milan-chvojka-382a9b18/", "https://www.linkedin.com/in/stedry/"):
+            continue  # Milan a Petr v patičce, jediné povolené odkazy ven
         if re.match(r"[a-z]+:", ref):
             chyby.append(f"{rel}: odkaz ven {ref}")
             continue
@@ -91,7 +91,7 @@ for r in cs & en:
         chyby.append(f"{r}: jazyky mají jiné kotvy")
 
 # Česká písmena v angličtině smějí být jen ve vlastních jménech a v přepínači jazyka.
-JMENA = re.compile(r"Česky|Kč|Hopsárium|Kavárna Místo|Česká spořitelna|Rohlík|ZUŠ|Novák")
+JMENA = re.compile(r"Česky|Kč|Hopsárium|Kavárna Místo|Česká spořitelna|Rohlík|ZUŠ|Novák|Petr Štědrý")
 for r in en:
     for s in pages[os.path.join("en", r)].text:
         if re.search(r"[ěščřžýáíéůúťďňĚŠČŘŽÝÁÍÉŮÚ]", JMENA.sub("", s)):
