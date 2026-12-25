@@ -18,11 +18,14 @@ class P(HTMLParser):
     def __init__(self, rel):
         super().__init__()
         self.rel, self.stack, self.ids, self.refs, self.text = rel, [], set(), [], []
+        self.og = {}
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag not in VOID:
             self.stack.append(tag)
+        if a.get("property", "").startswith("og:"):
+            self.og[a["property"]] = a.get("content", "")
         if "id" in a:
             if a["id"] in self.ids:
                 chyby.append(f"{self.rel}: dvakrát id {a['id']}")
@@ -68,6 +71,17 @@ for rel, p in pages.items():
             chyby.append(f"{rel}: chybí {ref}")
         elif anchor and anchor not in pages[cil].ids:
             chyby.append(f"{rel}: chybí kotva {ref}")
+
+# Náhled odkazu na sítích: adresa stránky a obrázek v jejím jazyce, který v docs/ opravdu je.
+WEB = "https://milanchvojka.github.io/three-ai-designers/"
+for rel, p in pages.items():
+    obrazek = f"img/nahled-{'en' if rel.startswith('en' + os.sep) else 'cs'}.jpg"
+    if p.og.get("og:url") != WEB + re.sub(r"index\.html$", "", rel):
+        chyby.append(f"{rel}: náhled odkazu vede na {p.og.get('og:url')}")
+    if p.og.get("og:image") != WEB + obrazek or not os.path.exists(os.path.join(OUT, obrazek)):
+        chyby.append(f"{rel}: náhled odkazu nemá obrázek {obrazek}")
+    if not p.og.get("og:title") or not p.og.get("og:description"):
+        chyby.append(f"{rel}: náhled odkazu nemá titulek nebo popis")
 
 cs = {r for r in pages if not r.startswith("en" + os.sep)}
 en = {os.path.relpath(r, "en") for r in pages if r.startswith("en" + os.sep)}

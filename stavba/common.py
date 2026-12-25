@@ -124,6 +124,9 @@ POLE_PAS = pole("#17191e #2e1022 #ff77aa", ".3")
 LINKEDIN = "https://www.linkedin.com/in/milan-chvojka-382a9b18/"
 
 
+WEB = "https://milanchvojka.github.io/three-ai-designers/"  # náhled odkazu potřebuje celé adresy
+
+
 def autor():
     return f'<a href="{LINKEDIN}" target="_blank" rel="noopener">Milan Chvojka</a>'
 
@@ -173,6 +176,9 @@ def page(slug, title, body, depth=0, scripts=(), description=""):
     full_title = f"{titul} | {nazev}" if title != TITLE else nazev
     desc = esc(description or T("Případová studie: tři AI designéři dostali totéž zadání a sedmičlenná rada AI rolí je naslepo srovnala.",
                                 "Case study: three AI designers got the same brief and a panel of seven AI roles compared them blind."))
+    adresa = WEB + ("en/" if en() else "") + re.sub(r"index\.html$", "", slug)
+    alt_obr = esc(T("Tři AI designéři, jedno zadání: tatáž obrazovka aplikace ve třech návrzích A, B a C",
+                    "Three AI designers, one brief: the same app screen in three designs, A, B and C"))
     doc = f"""<!doctype html>
 <html lang="{LANG_KOD()}">
 <head>
@@ -180,6 +186,18 @@ def page(slug, title, body, depth=0, scripts=(), description=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{desc}">
 <title>{esc(full_title)}</title>
+<meta name="author" content="Milan Chvojka">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{esc(nazev)}">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{adresa}">
+<meta property="og:locale" content="{T("cs_CZ", "en_US")}">
+<meta property="og:image" content="{WEB}img/nahled-{LANG_KOD()}.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="{alt_obr}">
+<meta name="twitter:card" content="summary_large_image">
 {alt}
 <link rel="preload" href="{root}fonts/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}style.css">{js}

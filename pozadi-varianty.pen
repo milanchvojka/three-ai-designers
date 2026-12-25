@@ -1,0 +1,1328 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "mehJ9",
+          "x": 0,
+          "y": 0,
+          "name": "1 · Linky, třikrát pomalejší",
+          "width": 1960,
+          "fill": "#faf9f6",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "e0cZIO",
+              "name": "Popis",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xeZ9K",
+                  "name": "Název",
+                  "fill": "#17191e",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.6,
+                  "content": "1 · Linky, čtyřikrát pomalejší"
+                },
+                {
+                  "type": "text",
+                  "id": "l657tU",
+                  "name": "Vysvětlení",
+                  "fill": "#5b5e66",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Dnešní vzor. Jeden svazek se rozdělí na tři. Tahle rychlost už je ve studii."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W97K3",
+              "name": "Ukázky",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ue617",
+                  "name": "Úvod studie",
+                  "width": 1240,
+                  "height": 660,
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "pozadi/1-linky.glsl",
+                    "uniforms": {
+                      "cA": "#17191e",
+                      "cB": "#40132b",
+                      "cC": "#ff77aa",
+                      "sila": 0.8,
+                      "klid": 1
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "w51P8",
+                      "name": "Nadpis",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hhQ7S",
+                          "name": "Řádek 1",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "Tři AI designéři,"
+                        },
+                        {
+                          "type": "text",
+                          "id": "q4S6hB",
+                          "name": "Řádek 2",
+                          "fill": "#ff77aa",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "jedno zadání"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "fLSBu",
+                      "name": "Perex",
+                      "width": 620,
+                      "fill": "#ffffff",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 19,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Tři AI designéři dostali totéž zadání, stejná data a stejnou sadu komponent. Každý nakreslil obrazovky verze 1 desktopové aplikace Finance Inspector. Sedm AI rolí je pak srovnalo naslepo, bez znalosti, kdo co nakreslil.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y9x2M",
+                      "name": "Tlačítko",
+                      "fill": "#ff77aa",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f2Wn3",
+                          "name": "Text tlačítka",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Projít návrhy"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PeDmT",
+                  "name": "Další místa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N7A0D",
+                      "name": "Tmavý pás",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/1-linky.glsl",
+                        "uniforms": {
+                          "cA": "#17191e",
+                          "cB": "#2e1022",
+                          "cC": "#ff77aa",
+                          "sila": 0.3,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Wtjq1",
+                          "name": "Nadpis pásu",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Jak se hodnotilo"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vZuHR",
+                          "name": "Text pásu",
+                          "width": 400,
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Každá role četla návrhy sama a neviděla zprávy ostatních. Teprve potom vznikl společný závěr.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "D5gQtd",
+                      "name": "Růžový závěr",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/1-linky.glsl",
+                        "uniforms": {
+                          "cA": "#ff77aa",
+                          "cB": "#f05a95",
+                          "cC": "#ffd3e4",
+                          "sila": 0.75,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "w84N9q",
+                          "name": "Nadpis závěru",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Podívejte se na výsledek"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ub8Ce",
+                          "name": "Text závěru",
+                          "width": 400,
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Který návrh vyhrál a co si z ostatních vzít.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "t5FMI",
+          "x": 0,
+          "y": 860,
+          "name": "2 · Vrstevnice",
+          "width": 1960,
+          "fill": "#faf9f6",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "BrEFe",
+              "name": "Popis",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DNEVZ",
+                  "name": "Název",
+                  "fill": "#17191e",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.6,
+                  "content": "2 · Vrstevnice"
+                },
+                {
+                  "type": "text",
+                  "id": "HyxTY",
+                  "name": "Vysvětlení",
+                  "fill": "#5b5e66",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Čáry jako na mapě. Celek se přelévá tak zvolna, že při čtení skoro stojí."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "T0l1H",
+              "name": "Ukázky",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xAYWb",
+                  "name": "Úvod studie",
+                  "width": 1240,
+                  "height": 660,
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "pozadi/2-vrstevnice.glsl",
+                    "uniforms": {
+                      "cA": "#17191e",
+                      "cB": "#40132b",
+                      "cC": "#ff77aa",
+                      "sila": 0.8,
+                      "klid": 1
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VQe3e",
+                      "name": "Nadpis",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DIHSx",
+                          "name": "Řádek 1",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "Tři AI designéři,"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tX7DZ",
+                          "name": "Řádek 2",
+                          "fill": "#ff77aa",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "jedno zadání"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "trdmF",
+                      "name": "Perex",
+                      "width": 620,
+                      "fill": "#ffffff",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 19,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Tři AI designéři dostali totéž zadání, stejná data a stejnou sadu komponent. Každý nakreslil obrazovky verze 1 desktopové aplikace Finance Inspector. Sedm AI rolí je pak srovnalo naslepo, bez znalosti, kdo co nakreslil.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o0xFb",
+                      "name": "Tlačítko",
+                      "fill": "#ff77aa",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "V1jD19",
+                          "name": "Text tlačítka",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Projít návrhy"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n784uJ",
+                  "name": "Další místa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "V9enq",
+                      "name": "Tmavý pás",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/2-vrstevnice.glsl",
+                        "uniforms": {
+                          "cA": "#17191e",
+                          "cB": "#2e1022",
+                          "cC": "#ff77aa",
+                          "sila": 0.3,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OUsal",
+                          "name": "Nadpis pásu",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Jak se hodnotilo"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VnrM4",
+                          "name": "Text pásu",
+                          "width": 400,
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Každá role četla návrhy sama a neviděla zprávy ostatních. Teprve potom vznikl společný závěr.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cWGzm",
+                      "name": "Růžový závěr",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/2-vrstevnice.glsl",
+                        "uniforms": {
+                          "cA": "#ff77aa",
+                          "cB": "#f05a95",
+                          "cC": "#ffd3e4",
+                          "sila": 0.75,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wKvig",
+                          "name": "Nadpis závěru",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Podívejte se na výsledek"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cXbpJ",
+                          "name": "Text závěru",
+                          "width": 400,
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Který návrh vyhrál a co si z ostatních vzít.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e9bBp",
+          "x": 0,
+          "y": 1720,
+          "name": "3 · Tři kruhy",
+          "width": 1960,
+          "fill": "#faf9f6",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ndSh6",
+              "name": "Popis",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "n1nTUW",
+                  "name": "Název",
+                  "fill": "#17191e",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.6,
+                  "content": "3 · Tři kruhy"
+                },
+                {
+                  "type": "text",
+                  "id": "kqD0y",
+                  "name": "Vysvětlení",
+                  "fill": "#5b5e66",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Tři středy, tři designéři. Kde se kruhy překryjí, vznikne jemný vzor."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xbgeL",
+              "name": "Ukázky",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Lh5Gz",
+                  "name": "Úvod studie",
+                  "width": 1240,
+                  "height": 660,
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "pozadi/3-kruhy.glsl",
+                    "uniforms": {
+                      "cA": "#17191e",
+                      "cB": "#40132b",
+                      "cC": "#ff77aa",
+                      "sila": 0.8,
+                      "klid": 1
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LtUSh",
+                      "name": "Nadpis",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OexwE",
+                          "name": "Řádek 1",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "Tři AI designéři,"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fxlw9",
+                          "name": "Řádek 2",
+                          "fill": "#ff77aa",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "jedno zadání"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ihDJ9",
+                      "name": "Perex",
+                      "width": 620,
+                      "fill": "#ffffff",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 19,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Tři AI designéři dostali totéž zadání, stejná data a stejnou sadu komponent. Každý nakreslil obrazovky verze 1 desktopové aplikace Finance Inspector. Sedm AI rolí je pak srovnalo naslepo, bez znalosti, kdo co nakreslil.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f6FGF",
+                      "name": "Tlačítko",
+                      "fill": "#ff77aa",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jId5X",
+                          "name": "Text tlačítka",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Projít návrhy"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EqWWM",
+                  "name": "Další místa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vB9GJ",
+                      "name": "Tmavý pás",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/3-kruhy.glsl",
+                        "uniforms": {
+                          "cA": "#17191e",
+                          "cB": "#2e1022",
+                          "cC": "#ff77aa",
+                          "sila": 0.3,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "a5Zo6",
+                          "name": "Nadpis pásu",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Jak se hodnotilo"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y4wXL",
+                          "name": "Text pásu",
+                          "width": 400,
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Každá role četla návrhy sama a neviděla zprávy ostatních. Teprve potom vznikl společný závěr.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l94o9U",
+                      "name": "Růžový závěr",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/3-kruhy.glsl",
+                        "uniforms": {
+                          "cA": "#ff77aa",
+                          "cB": "#f05a95",
+                          "cC": "#ffd3e4",
+                          "sila": 0.75,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YIUxQ",
+                          "name": "Nadpis závěru",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Podívejte se na výsledek"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k4g5q8",
+                          "name": "Text závěru",
+                          "width": 400,
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Který návrh vyhrál a co si z ostatních vzít.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Sdp9I",
+          "x": 0,
+          "y": 2580,
+          "name": "4 · Záře",
+          "width": 1960,
+          "fill": "#faf9f6",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "uohJW",
+              "name": "Popis",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lZpB9",
+                  "name": "Název",
+                  "fill": "#17191e",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.6,
+                  "content": "4 · Záře"
+                },
+                {
+                  "type": "text",
+                  "id": "IWn60",
+                  "name": "Vysvětlení",
+                  "fill": "#5b5e66",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Bez kresby, jen barva. Nejklidnější, za textem není žádná hrana."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eW7MD",
+              "name": "Ukázky",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YPFxH",
+                  "name": "Úvod studie",
+                  "width": 1240,
+                  "height": 660,
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "pozadi/4-zare.glsl",
+                    "uniforms": {
+                      "cA": "#17191e",
+                      "cB": "#40132b",
+                      "cC": "#ff77aa",
+                      "sila": 0.8,
+                      "klid": 1
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i1y7na",
+                      "name": "Nadpis",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MLkvZ",
+                          "name": "Řádek 1",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "Tři AI designéři,"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s0H7sv",
+                          "name": "Řádek 2",
+                          "fill": "#ff77aa",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "jedno zadání"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "qLRkP",
+                      "name": "Perex",
+                      "width": 620,
+                      "fill": "#ffffff",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 19,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Tři AI designéři dostali totéž zadání, stejná data a stejnou sadu komponent. Každý nakreslil obrazovky verze 1 desktopové aplikace Finance Inspector. Sedm AI rolí je pak srovnalo naslepo, bez znalosti, kdo co nakreslil.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q1HSps",
+                      "name": "Tlačítko",
+                      "fill": "#ff77aa",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ASKkP",
+                          "name": "Text tlačítka",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Projít návrhy"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FvvoQ",
+                  "name": "Další místa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cb0MI",
+                      "name": "Tmavý pás",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/4-zare.glsl",
+                        "uniforms": {
+                          "cA": "#17191e",
+                          "cB": "#2e1022",
+                          "cC": "#ff77aa",
+                          "sila": 0.3,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k7vcI",
+                          "name": "Nadpis pásu",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Jak se hodnotilo"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s9Iusc",
+                          "name": "Text pásu",
+                          "width": 400,
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Každá role četla návrhy sama a neviděla zprávy ostatních. Teprve potom vznikl společný závěr.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a3tZ9",
+                      "name": "Růžový závěr",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/4-zare.glsl",
+                        "uniforms": {
+                          "cA": "#ff77aa",
+                          "cB": "#f05a95",
+                          "cC": "#ffd3e4",
+                          "sila": 0.75,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N5PSNA",
+                          "name": "Nadpis závěru",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Podívejte se na výsledek"
+                        },
+                        {
+                          "type": "text",
+                          "id": "N4CXwj",
+                          "name": "Text závěru",
+                          "width": 400,
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Který návrh vyhrál a co si z ostatních vzít.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Bdklg",
+          "x": 0,
+          "y": 3440,
+          "name": "5 · Tečky",
+          "width": 1960,
+          "fill": "#faf9f6",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "RpZdp",
+              "name": "Popis",
+              "width": "fill_container",
+              "gap": 20,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "q5Lifz",
+                  "name": "Název",
+                  "fill": "#17191e",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": -0.6,
+                  "content": "5 · Tečky"
+                },
+                {
+                  "type": "text",
+                  "id": "V4wuj",
+                  "name": "Vysvětlení",
+                  "fill": "#5b5e66",
+                  "fontFamily": "IBM Plex Sans",
+                  "fontSize": 18,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "content": "Mřížka teček, které se pomalu zvětšují a zmenšují."
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "saFS0",
+              "name": "Ukázky",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "V4VLm",
+                  "name": "Úvod studie",
+                  "width": 1240,
+                  "height": 660,
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "pozadi/5-tecky.glsl",
+                    "uniforms": {
+                      "cA": "#17191e",
+                      "cB": "#40132b",
+                      "cC": "#ff77aa",
+                      "sila": 0.8,
+                      "klid": 1
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    80
+                  ],
+                  "justifyContent": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e6euf",
+                      "name": "Nadpis",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J7zlIR",
+                          "name": "Řádek 1",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "Tři AI designéři,"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xedc4",
+                          "name": "Řádek 2",
+                          "fill": "#ff77aa",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 68,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.6,
+                          "lineHeight": 1.08,
+                          "content": "jedno zadání"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "q7b3AE",
+                      "name": "Perex",
+                      "width": 620,
+                      "fill": "#ffffff",
+                      "fontFamily": "IBM Plex Sans",
+                      "fontSize": 19,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Tři AI designéři dostali totéž zadání, stejná data a stejnou sadu komponent. Každý nakreslil obrazovky verze 1 desktopové aplikace Finance Inspector. Sedm AI rolí je pak srovnalo naslepo, bez znalosti, kdo co nakreslil.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W6DYMX",
+                      "name": "Tlačítko",
+                      "fill": "#ff77aa",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        22
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m3fF9",
+                          "name": "Text tlačítka",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "content": "Projít návrhy"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z0nKK",
+                  "name": "Další místa",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wRa1W",
+                      "name": "Tmavý pás",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/5-tecky.glsl",
+                        "uniforms": {
+                          "cA": "#17191e",
+                          "cB": "#2e1022",
+                          "cC": "#ff77aa",
+                          "sila": 0.3,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xYa8w",
+                          "name": "Nadpis pásu",
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Jak se hodnotilo"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZfyW7",
+                          "name": "Text pásu",
+                          "width": 400,
+                          "fill": "#ffffff",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Každá role četla návrhy sama a neviděla zprávy ostatních. Teprve potom vznikl společný závěr.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DiTlv",
+                      "name": "Růžový závěr",
+                      "width": "fill_container",
+                      "height": 322,
+                      "fill": {
+                        "type": "shader",
+                        "enabled": true,
+                        "url": "pozadi/5-tecky.glsl",
+                        "uniforms": {
+                          "cA": "#ff77aa",
+                          "cB": "#f05a95",
+                          "cC": "#ffd3e4",
+                          "sila": 0.75,
+                          "klid": 0.8
+                        }
+                      },
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 40,
+                      "justifyContent": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BH8if",
+                          "name": "Nadpis závěru",
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": -0.9,
+                          "content": "Podívejte se na výsledek"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pwYgq",
+                          "name": "Text závěru",
+                          "width": 400,
+                          "fill": "#17191e",
+                          "fontFamily": "IBM Plex Sans",
+                          "fontSize": 17,
+                          "fontWeight": "400",
+                          "lineHeight": 1.55,
+                          "content": "Který návrh vyhrál a co si z ostatních vzít.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "9cb73c63-f3e9-4874-80d5-083418f2d8ac"
+}

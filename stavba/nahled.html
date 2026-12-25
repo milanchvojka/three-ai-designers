@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Náhled pro sdílení</title>
+<!-- Předloha obrázku, který LinkedIn a další sítě ukážou u odkazu. Fotí ji ./scripts/snimky.sh do docs/img/nahled-{cs,en}.jpg.
+     Písmo je velké schválně: v příspěvku je obrázek široký jen asi 550 bodů. -->
+<link rel="stylesheet" href="../docs/style.css">
+<script src="../docs/head.js" defer></script>
+<style>
+  body { width: 1200px; height: 630px; overflow: hidden; }
+  .hero { height: 630px; padding: 0; }
+  .hero h1 { position: absolute; left: 64px; top: 48px; margin: 0; max-width: none; font-size: 104px; line-height: 1; letter-spacing: -.03em; }
+  .hero h1 .r { overflow: visible; }
+  .okna { position: absolute; left: 64px; right: 64px; top: 334px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .okna .L { width: 34px; height: 34px; font-size: 22px; display: grid; place-items: center; }
+  .okna .okno-lista { height: 46px; }
+  .okna img { display: block; width: 100%; height: auto; }
+  body > button, .hero button { display: none; }
+</style>
+</head>
+<body>
+<header class="hero">
+<canvas class="pole" data-pole="#17191e #40132b #ff77aa" data-sila=".8" aria-hidden="true"></canvas>
+<h1><span class="r"><span id="r1"></span></span><span class="r"><span id="r2"></span></span></h1>
+<div class="okna" id="okna"></div>
+</header>
+<script>
+  var en = location.hash === "#en";
+  document.documentElement.lang = en ? "en" : "cs";
+  document.getElementById("r1").textContent = en ? "Three AI designers," : "Tři AI designéři,";
+  document.getElementById("r2").textContent = en ? "one brief" : "jedno zadání";
+  document.getElementById("okna").innerHTML = [["A", "F01-1-mesic-jak-na-tom-jsme"], ["B", "F01-1-listopad-2026"], ["C", "F01-1-mesic-jak-na-tom-jsme"]].map(function (o) {
+    return '<span class="okno"><span class="okno-lista"><i></i><i></i><i></i><span class="L L-' + o[0] + '">' + o[0] + '</span></span>' +
+      '<img alt="" src="../docs/img/' + (en ? "en/" : "") + o[0] + "/" + o[1] + '.png"></span>';
+  }).join("");
+</script>
+</body>
+</html>
